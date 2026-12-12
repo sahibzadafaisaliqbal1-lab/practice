@@ -76,7 +76,7 @@ a:hover {
 }
 
 .backgroundone {
-    background-image: url(./img/about-us-hero-cover@2x.webp);
+    background-image: url(about-us-hero-cover@2x.webp);
     height: 60vh;
     background-position: center;
     background-repeat: no-repeat;
@@ -139,7 +139,7 @@ a:hover {
 /*header code ended*/
 /*footer code start*/
 .sectionnine {
-    background-image: url(./img/contact-cta-cover@2x.webp);
+    background-image: url(contact-cta-cover@2x.webp);
     height: 100vh;
     background-position: center;
     background-repeat: no-repeat;
@@ -369,7 +369,6 @@ body {
     color: #574638;
 
     font-size: 30px;
-
     margin-bottom: 18px;
 }
 
@@ -380,7 +379,6 @@ body {
     color: #3d5870;
 
     font-size: 18px;
-
     line-height: 1.7;
 }
 
@@ -481,7 +479,7 @@ body {
     display: flex;
     align-items: center;
 
-    background-image: url("./img/about-us-testimonial-cover@2x.webp");
+    background-image: url("about-us-testimonial-cover@2x.webp");
     background-size: cover;
     background-position: center;
 

@@ -77,7 +77,7 @@ a:hover {
 }
 
 .backgroundone {
-    background-image: url(./img/services-hero-cover-scaled.webp);
+    background-image: url(services-hero-cover-scaled.webp);
     height: 90vh;
     background-position: center;
     background-repeat: no-repeat;
@@ -135,7 +135,7 @@ a:hover {
 /*header code ended*/
 /*footer code start*/
 .sectionnine {
-    background-image: url(./img/contact-cta-cover@2x.webp);
+    background-image: url(contact-cta-cover@2x.webp);
     height: 100vh;
     background-position: center;
     background-repeat: no-repeat;

@@ -1,0 +1,831 @@
+/*header code start*/
+
+* {
+    margin: 0;
+    padding: 0%;
+
+}
+
+.head {
+    display: flex;
+    height: 20px;
+    padding: 20px;
+    align-items: center;
+    background-color: rgb(92, 84, 77);
+     margin-top: 20px;
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+.headerone {
+    display: flex;
+    gap: 50px;
+    height: 60px;
+    align-items: center;
+    list-style: none;
+    margin-left: 80px;
+}
+
+.buttop {
+    background-color: rgb(92, 84, 77);
+    border: none;
+    border-radius: 50px;
+    width: 150px;
+    height: 50px;
+    color: whitesmoke;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.buttop:hover {
+    background-color: rgb(160, 135, 110);
+}
+
+.headerone,
+a {
+    color: whitesmoke;
+    text-decoration: none;
+     font-size: 18px;
+}
+
+ul,
+a:hover {
+    color: rgb(196, 162, 123);
+    text-decoration: underline;
+}
+
+.icon {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.search {
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.backgroundone {
+    background-image: url(./img/services-hero-cover-scaled.webp);
+    height: 90vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: -80px;
+    padding-top: 250px;
+    display: flex;
+    align-items: center;
+}
+
+.mainheading {
+    display: block;
+    margin: auto;
+    text-align: center;
+
+}
+
+.mainh {
+    font-size: 50px;
+    color: rgb(255, 255, 255);
+}
+
+.mainp {
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+}
+
+.maincases {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.maincasesh {
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+.maincasesp {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.classdiv {
+    border: 1px solid rgb(230, 230, 230);
+    padding: 50px;
+    border-radius: 10px;
+}
+
+.classdiv:hover {
+    background-color: rgb(160, 135, 110);
+    color: beige;
+}
+
+/*header code ended*/
+/*footer code start*/
+.sectionnine {
+    background-image: url(./img/contact-cta-cover@2x.webp);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-items: center;
+
+
+}
+
+.buttnine {
+    display: block;
+    margin: auto;
+    height: 40px;
+    width: 90%;
+    background-color: rgb(160, 135, 110);
+    border-radius: 10px;
+    color: beige;
+
+}
+
+.buttnine:hover {
+    background-color: gray;
+}
+
+.buttonfooter {
+    width: 80%;
+    height: 20%;
+    background-color: rgb(58, 53, 46);
+    border: none;
+    border-radius: 10px;
+}
+
+.buttonfooter:hover {
+    background-color: rgb(47, 42, 35);
+}
+
+.footerline {
+    border: 1px solid rgb(62, 55, 48);
+    margin-top: 60px;
+    width: 95%;
+    margin-left: 30px;
+
+}
+
+/*footer code end*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    color: #5f554d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 80%;
+
+    margin: 0 auto;
+}
+
+/* =========================
+           TOP SPACE
+        ========================== */
+
+.top-space {
+    height: 180px;
+}
+
+/* =========================
+           HELP BANNER
+        ========================== */
+
+.help-section {
+    position: relative;
+    height: 220px;
+    background: #60574f;
+    border-radius: 10px;
+    overflow: visible;
+    display: flex;
+    align-items: center;
+}
+
+.lawyer-image {
+    position: absolute;
+    left: 55px;
+    bottom: 0;
+    width: 225px;
+    height: 280px;
+    object-fit: contain;
+    object-position: bottom;
+}
+
+.help-content {
+    margin-left: 335px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: calc(100% - 415px);
+}
+
+.help-text h2 {
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 37px;
+    line-height: 1.1;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.help-text p {
+    color: #ddd9d5;
+    font-size: 14px;
+    letter-spacing: .1px;
+}
+
+.contact-btn {
+    background: #a99177;
+    color: white;
+    text-decoration: none;
+    padding: 17px 36px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    min-width: 158px;
+    text-align: center;
+    transition: .2s ease;
+}
+
+.contact-btn:hover {
+    background: #b39a7e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #604f43;
+}
+
+/* MAIN SECTION */
+
+.faq-section {
+    width: 80%;
+
+    margin: 100px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 54px;
+    align-items: start;
+    margin-bottom: 30px;
+}
+
+/* LEFT IMAGE */
+
+.faq-image {
+    width: 100%;
+    height: 609px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.faq-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* RIGHT CONTENT */
+
+.faq-content {
+    padding-top: 89px;
+}
+
+.faq-content h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 47px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: #604f43;
+    margin-bottom: 23px;
+}
+
+.faq-content p {
+    font-size: 14px;
+    line-height: 25px;
+    color: #604f43;
+    margin-bottom: 43px;
+    max-width: 480px;
+}
+
+/* FAQ BOX */
+
+.faq-box {
+    width: 100%;
+    margin-bottom: 18px;
+    background: #fafafa;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* FAQ BUTTON */
+
+.faq-question {
+    width: 100%;
+    height: 56px;
+    padding: 0 29px;
+    border: none;
+    background: #fafafa;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    cursor: pointer;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #604f43;
+    text-align: left;
+}
+
+/* ARROW */
+
+.arrow {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: #aaa;
+    transition: transform 0.3s ease;
+}
+
+/* ANSWER */
+
+.faq-answer {
+    display: none;
+    padding: 0 29px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 23px;
+    color: #777;
+}
+
+.faq-box.active .faq-answer {
+    display: block;
+}
+
+.faq-box.active .arrow {
+    transform: rotate(180deg);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .faq-section {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .faq-image {
+        height: 500px;
+    }
+
+    .faq-content {
+        padding-top: 0;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .faq-section {
+        margin-top: 50px;
+    }
+
+    .faq-image {
+        height: 400px;
+    }
+
+    .faq-content h1 {
+        font-size: 38px;
+    }
+
+    .faq-content p {
+        font-size: 13px;
+    }
+
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+}
+
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.services-section {
+    width: 100%;
+    min-height: 694px;
+    background: #25231f;
+    color: #ffffff;
+    padding: 125px 0 100px;
+    margin-bottom: 20px;
+}
+
+.services-container {
+    width: 80%;
+
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    column-gap: 50px;
+}
+
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.services-intro {
+    padding-top: 4px;
+}
+
+.services-intro h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    line-height: 1.22;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 34px;
+}
+
+.services-intro p {
+    width: 350px;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #ffffff;
+    margin-bottom: 28px;
+}
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 180px;
+    height: 55px;
+
+    background: #a98f73;
+    color: #ffffff;
+
+    text-decoration: none;
+    border-radius: 6px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+    background: #b69c80;
+}
+
+
+/* =========================
+   SERVICES GRID
+========================= */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px 0;
+}
+
+
+/* =========================
+   SERVICE CARD
+========================= */
+
+.service-card {
+    width: 100%;
+    height: 160px;
+
+    padding: 0 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+
+    border-radius: 10px;
+
+    background: transparent;
+
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    background: #3b372f;
+}
+
+
+/* Active Accounting Card */
+
+
+/* =========================
+   ICON
+========================= */
+
+.service-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    color: #ae967b;
+
+    font-size: 29px;
+
+    margin-bottom: 4px;
+}
+
+
+/* =========================
+   CARD TITLE
+========================= */
+
+.service-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 26px;
+    line-height: 24px;
+    font-weight: 700;
+
+    color: #ffffff;
+
+    margin-bottom: 12px;
+}
+
+
+/* =========================
+   CARD TEXT
+========================= */
+
+.service-card p {
+    font-size: 18px;
+    line-height: 21px;
+
+    color: #d7d4d1;
+
+    max-width: 260px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .services-section {
+        padding: 80px 0;
+    }
+
+    .services-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .services-intro p {
+        width: 100%;
+    }
+
+    .services-grid {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .services-section {
+        padding: 60px 0;
+    }
+
+    .services-container {
+        width: 88%;
+    }
+
+    .services-intro h1 {
+        font-size: 35px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card {
+        height: 150px;
+    }
+
+}
+
+/*before logos section started*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ffffff;
+    color: #27282b;
+    font-family: "DM Sans", sans-serif;
+}
+
+.services-sectionb {
+    max-width: 80%;
+    margin: 0 auto;
+    padding: 75px 30px 80px;
+}
+
+/* Heading */
+.section-title {
+    max-width: 750px;
+    margin: 0 auto 75px;
+    text-align: center;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 42px;
+    line-height: 1.5;
+    font-weight: 600;
+    color: #765b43;
+}
+
+/* Cards container */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* Individual card */
+.card {
+    min-height: 425px;
+    padding: 56px 31px 30px;
+
+    border: 1px solid #e3e0dd;
+    border-radius: 9px;
+    background: #fff;
+
+    position: relative;
+}
+/* Hover effect */
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.10);
+  border-color: transparent;
+}
+
+/* Profile image */
+.profile-image {
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 49px;
+}
+
+/* Icon in top-right */
+.card-icon {
+    position: absolute;
+    top: 59px;
+    right: 32px;
+
+    color: #ebe7e3;
+    font-size: 27px;
+}
+
+/* Card title */
+.card h2 {
+    margin-bottom: 16px;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 25px;
+    line-height: 1.3;
+    font-weight: 700;
+    color: #765b43;
+}
+
+/* Description */
+.card-description {
+    max-width: 270px;
+
+    font-size: 18px;
+    line-height: 1.75;
+    color: #173b55;
+}
+
+/* Person information */
+.person {
+    margin-top: 41px;
+
+    font-size: 16px;
+    color: #173b55;
+}
+
+.person strong {
+    color: #173b55;
+    font-weight: 700;
+}
+
+.person span {
+    color: #765b43;
+}
+
+
+/* --------------------------------
+           Responsive
+        -------------------------------- */
+
+@media (max-width: 850px) {
+    .cards {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .section-title {
+        font-size: 36px;
+        margin-bottom: 50px;
+    }
+
+    .card {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 500px) {
+    .services-sectionb {
+        padding: 50px 20px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .card {
+        padding: 40px 25px 30px;
+    }
+
+    .card-icon {
+        top: 42px;
+        right: 25px;
+    }
+
+    .profile-image {
+        width: 90px;
+        height: 90px;
+        margin-bottom: 35px;
+    }
+}
+
+/*before logos section ended*/

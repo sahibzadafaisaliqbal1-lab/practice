@@ -763,3 +763,57 @@ a:hover {
     }
 
 }
+
+@media screen and (max-width: 768px) {
+
+    .head {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 20px 10px !important;
+        gap: 20px !important;
+    }
+
+    .logo {
+        justify-content: center !important;
+        width: 100%;
+    }
+
+    .logo img {
+        width: 140px !important;
+    }
+
+    .headerone {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        gap: 15px !important;
+    }
+
+    .headerone a {
+        font-size: 14px !important;
+    }
+
+    .icon {
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: center !important;
+        align-items: center !important;
+        width: 100%;
+        margin: 0 !important;
+        gap: 20px !important;
+    }
+
+    .buttop {
+        width: 140px !important;
+        height: 40px !important;
+    }
+
+}
+

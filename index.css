@@ -299,3 +299,504 @@ a:hover {
     margin-left: 30px;
 
 }
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 992px) {
+
+    .head {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 0;
+    }
+
+    .headerone {
+        margin-left: 0;
+        gap: 25px;
+    }
+
+    .hero-section {
+        padding-top: 150px;
+    }
+
+    .one h2 {
+        font-size: 60px;
+    }
+
+    .sectiontwo {
+        height: auto;
+    }
+
+    .sectiontwo > div:nth-child(2) > div {
+        margin-left: 0 !important;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .sectionsix,
+    .sectionseven,
+    .sectioneight {
+        height: 55vh;
+    }
+
+    .sectionnine {
+        height: auto !important;
+        padding: 30px 15px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    /* HEADER */
+
+    .head {
+        height: auto;
+        margin-top: 0;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 130px;
+    }
+
+    .headerone {
+        height: auto;
+        margin-left: 0;
+        padding: 0;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .headerone a {
+        font-size: 14px;
+    }
+
+    .icon {
+        margin: auto;
+        gap: 20px;
+    }
+
+    .buttop {
+        height: 40px;
+    }
+
+
+    /* HERO SECTION */
+
+    .hero-section {
+        height: auto;
+        min-height: 600px;
+        margin-top: 0;
+        padding: 70px 15px 35px;
+        background-position: center;
+    }
+
+    .one {
+        margin-left: 0;
+        margin-bottom: 30px;
+        font-size: 18px;
+    }
+
+    .one h2 {
+        font-size: 45px;
+        margin-bottom: 10px;
+    }
+
+    .one p {
+        font-size: 16px;
+    }
+
+    .two {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .butone,
+    .buttwo {
+        margin-left: 0;
+        width: 150px;
+        font-size: 13px;
+    }
+
+    .line {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 35px;
+    }
+
+    .text > div:last-child {
+        flex-direction: column !important;
+        gap: 15px;
+        margin-top: 20px !important;
+    }
+
+    .text > div:last-child > div {
+        margin-top: 5px !important;
+        align-items: center;
+    }
+
+    .text > div:last-child h3 {
+        font-size: 19px !important;
+    }
+
+
+    /* LEGAL ADVICE SECTION */
+
+    body > section:nth-of-type(1) {
+        flex-direction: column;
+        padding: 30px 20px !important;
+        gap: 20px;
+        align-items: flex-start !important;
+    }
+
+    body > section:nth-of-type(1) h2 {
+        font-size: 27px !important;
+    }
+
+    body > section:nth-of-type(1) div {
+        margin-left: 0 !important;
+        font-size: 16px !important;
+    }
+
+    body > section:nth-of-type(1) br {
+        display: none;
+    }
+
+
+    /* FEATURES SECTION */
+
+    body > div > div {
+        padding: 25px 20px !important;
+        margin-left: 0 !important;
+        flex-direction: column;
+        gap: 30px !important;
+        align-items: stretch !important;
+    }
+
+    body > div > div > div {
+        width: 100%;
+    }
+
+    body > div > div h4 {
+        font-size: 22px !important;
+    }
+
+    body > div > div p {
+        font-size: 16px !important;
+    }
+
+
+    /* STATISTICS SECTION */
+
+    body > section:nth-of-type(2) {
+        margin-left: 15px !important;
+        margin-right: 15px !important;
+        padding: 25px 10px !important;
+        flex-wrap: wrap;
+        gap: 25px;
+        text-align: center;
+    }
+
+    body > section:nth-of-type(2) > div {
+        width: 45%;
+    }
+
+    body > section:nth-of-type(2) h1 {
+        font-size: 35px !important;
+    }
+
+    body > section:nth-of-type(2) p {
+        font-size: 16px !important;
+    }
+
+
+    /* PRACTICE AREAS */
+
+    .sectiontwo {
+        height: auto;
+        padding: 35px 10px;
+    }
+
+    .sectiontwo h2 {
+        font-size: 32px !important;
+    }
+
+    .sectiontwo p {
+        font-size: 15px !important;
+    }
+
+    .sectiontwo br {
+        display: none;
+    }
+
+    .sectiontwo > div:nth-child(2) {
+        padding: 15px !important;
+    }
+
+    .sectiontwo > div:nth-child(2) > div {
+        flex-direction: column;
+        margin: 0 !important;
+        padding: 0 !important;
+        gap: 35px;
+    }
+
+    .divfive {
+        width: 100%;
+    }
+
+    .hfive {
+        font-size: 24px;
+    }
+
+    .pfive {
+        font-size: 16px;
+    }
+
+    .buttonfive {
+        width: 85%;
+        margin-top: 30px;
+    }
+
+
+    /* MEET OUR LAWYERS */
+
+    body > section:nth-of-type(3) {
+        padding: 25px 20px !important;
+    }
+
+    body > section:nth-of-type(3) > div {
+        flex-direction: column;
+        gap: 15px !important;
+        margin: 0 !important;
+    }
+
+    body > section:nth-of-type(3) h1 {
+        font-size: 32px !important;
+    }
+
+    body > section:nth-of-type(3) p {
+        font-size: 16px !important;
+    }
+
+
+    /* LAWYERS CARDS */
+
+    body > section:nth-of-type(4) {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .sectionsix,
+    .sectionseven,
+    .sectioneight {
+        width: 100%;
+        height: 420px;
+        background-position: center;
+    }
+
+    .threepic {
+        padding-top: 100%;
+        font-size: 24px;
+    }
+
+
+    /* TESTIMONIALS */
+
+    body > section:nth-of-type(5) {
+        height: auto !important;
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+
+    .divsix {
+        height: auto;
+        margin-top: 0 !important;
+    }
+
+    .divsix h1 {
+        font-size: 38px !important;
+    }
+
+    .divsix p {
+        font-size: 18px !important;
+    }
+
+    .divsix h3 {
+        font-size: 20px !important;
+    }
+
+    body > section:nth-of-type(5) img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* CLIENT LOGOS */
+
+    body > div:has(> img[src*="client-logo"]) {
+        height: auto !important;
+        padding: 20px !important;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    body > div:has(> img[src*="client-logo"]) img {
+        width: 100px;
+        max-height: 45px;
+        object-fit: contain;
+    }
+
+
+    /* CONTACT SECTION */
+
+    .sectionnine {
+        height: auto !important;
+        flex-direction: column;
+        padding: 25px 15px;
+        gap: 20px;
+    }
+
+    .sectionnine > div {
+        width: 100% !important;
+        height: auto !important;
+        padding: 20px !important;
+    }
+
+    .sectionnine h1 {
+        font-size: 32px !important;
+    }
+
+    .sectionnine p {
+        font-size: 16px !important;
+        padding: 15px !important;
+    }
+
+    .sectionnine form {
+        padding: 0 !important;
+    }
+
+    .sectionnine form > div {
+        flex-direction: column;
+        gap: 15px !important;
+    }
+
+    .sectionnine input,
+    .sectionnine select {
+        width: 100% !important;
+        height: 42px !important;
+    }
+
+    .sectionnine form > input {
+        width: 100% !important;
+    }
+
+    .buttnine {
+        width: 100%;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        padding: 25px 15px !important;
+    }
+
+    footer > div:first-child {
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 15px !important;
+        margin-bottom: 35px !important;
+    }
+
+    footer > div:first-child > div {
+        width: 100%;
+        margin-top: 0 !important;
+    }
+
+    footer p {
+        font-size: 15px !important;
+    }
+
+    footer br {
+        display: none;
+    }
+
+    .footerline {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 25px;
+    }
+
+    footer > div:last-child {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    footer > div:last-child p {
+        font-size: 14px !important;
+    }
+
+}
+
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+    .one h2 {
+        font-size: 36px;
+    }
+
+    .headerone {
+        gap: 12px;
+    }
+
+    .headerone a {
+        font-size: 13px;
+    }
+
+    .butone,
+    .buttwo {
+        width: 135px;
+        font-size: 12px;
+    }
+
+    .sectionsix,
+    .sectionseven,
+    .sectioneight {
+        height: 350px;
+    }
+
+    .sectionnine h1 {
+        font-size: 28px !important;
+    }
+
+}

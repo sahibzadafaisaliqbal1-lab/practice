@@ -800,3 +800,20 @@ a:hover {
     }
 
 }
+@media screen and (max-width: 768px) {
+    body {
+        background-color: red !important;
+    }
+
+    .head {
+        background-color: blue !important;
+        flex-direction: column !important;
+        height: auto !important;
+    }
+
+    .headerone {
+        flex-direction: column !important;
+        margin-left: 0 !important;
+        height: auto !important;
+    }
+}

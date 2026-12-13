@@ -800,20 +800,155 @@ a:hover {
     }
 
 }
+
+/* MOBILE RESPONSIVE FIX */
+
 @media screen and (max-width: 768px) {
-    body {
-        background-color: red !important;
+
+    html, body {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
     }
 
+    * {
+        box-sizing: border-box !important;
+        min-width: 0;
+    }
+
+    img {
+        max-width: 100% !important;
+        height: auto;
+    }
+
+    /* Header */
     .head {
-        background-color: blue !important;
-        flex-direction: column !important;
+        width: 100% !important;
         height: auto !important;
+        margin: 0 !important;
+        padding: 15px !important;
+        flex-direction: column !important;
+        gap: 15px;
     }
 
     .headerone {
-        flex-direction: column !important;
+        width: 100%;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .icon {
+        margin: auto !important;
+    }
+
+    /* Hero */
+    .hero-section {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 600px;
+        margin: 0 !important;
+        padding: 60px 15px !important;
+        background-position: center;
+    }
+
+    .one {
         margin-left: 0 !important;
+    }
+
+    .one h2 {
+        font-size: 42px !important;
+    }
+
+    .line {
+        width: 100% !important;
+        margin-left: 0 !important;
+    }
+
+    /* All sections */
+    section {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    /* Flex layouts */
+    section,
+    footer > div {
+        flex-wrap: wrap !important;
+    }
+
+    /* Practice areas */
+    .sectiontwo {
+        padding: 30px 15px !important;
+    }
+
+    .sectiontwo > div:nth-child(2) > div {
+        flex-direction: column !important;
+        margin: 0 !important;
+        padding: 15px 0 !important;
+        gap: 30px;
+    }
+
+    .buttonfive {
+        width: 85% !important;
+    }
+
+    /* Lawyers */
+    body > section .sectionsix,
+    body > section .sectionseven,
+    body > section .sectioneight {
+        width: 100% !important;
+    }
+
+    /* Testimonials */
+    .divsix {
+        width: 100%;
         height: auto !important;
     }
+
+    /* Contact */
+    .sectionnine {
+        flex-direction: column !important;
+        padding: 20px !important;
+        gap: 20px;
+    }
+
+    .sectionnine > div {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    .sectionnine form > div {
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+
+    .sectionnine input,
+    .sectionnine select {
+        width: 100% !important;
+    }
+
+    /* Footer */
+    footer {
+        width: 100% !important;
+        padding: 20px !important;
+    }
+
+    footer > div:first-child {
+        flex-direction: column !important;
+        gap: 30px;
+    }
+
+    footer > div:last-child {
+        flex-direction: column !important;
+        gap: 15px;
+    }
+
 }
+
